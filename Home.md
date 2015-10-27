@@ -68,8 +68,8 @@ console.log(p.ignoreTree().$); // => "ignoreTree"
 
 ``` html
 <script src="strap.js" 
-	data-srcs="<$<this.tools = {}>$>,
-                   // (tools) { nullptr.js, iter.js, point.js }"
-	data-use>
+    data-srcs="<$<this.tools = {}>$>,
+               // (tools) { nullptr.js, iter.js, point.js }"
+    data-use>
 </script>
 ```
