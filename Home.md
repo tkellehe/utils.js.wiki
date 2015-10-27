@@ -14,7 +14,7 @@ Each tool is created with three different files.
 ***
 ***
 ## Current Tools
-There current tools being worked on are:
+The current tools being worked on are:
 
 ***
 ### nullptr.js
