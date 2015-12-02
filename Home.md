@@ -11,6 +11,20 @@ Each tool is created with three different files.
 
 *Note*: No variable names does not mean that the tool's name is removed, just the underlying object and functions used to create those objects' names were changed.
 
+Also, all of the tools will attach to the scope they are loaded into. This means that you can embed these tools within your own. To do so simply place the following into your code:
+
+```javascript
+var utils = {};
+function() {
+// Copy and paste tool here!
+}.call(utils);
+```
+
+Can also use the tool [```strap.js```](http://github.com/tkellehe/utils.js/wiki#strap.js) to load code into different scopes dynamically.
+
+_Coming Soon_
+If using the ```\<tool\>.wait.js``` you can just call the function ```utilsJS.load.\<tool\>.call(scope)```
+
 ***
 ***
 ## Current Tools
