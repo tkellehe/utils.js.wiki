@@ -23,7 +23,7 @@ function() {
 Can also use the tool [```strap.js```](http://github.com/tkellehe/utils.js/wiki#strap.js) to load code into different scopes dynamically.
 
 _Coming Soon_
-If using the ```<tool>.wait.js``` you can just call the function ```utilsJS.load.\<tool\>.call(scope)```
+If using the ```<tool>.wait.js``` you can just call the function ```utilsJS.load.<tool>.call(scope)```
 
 ***
 ***
