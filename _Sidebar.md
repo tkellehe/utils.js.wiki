@@ -2,4 +2,4 @@
 ***
 [Current Tools](https://github.com/tkellehe/utils.js/wiki#current-tools)
 ***
-[iter.js]()
+[iter.js](https://github.com/tkellehe/utils.js/wiki/iter.js)
