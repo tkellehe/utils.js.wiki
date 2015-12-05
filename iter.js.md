@@ -1,0 +1,29 @@
+![#iter.js](http://tkellehe.github.io/utils.js/iter.js/images/iterjs_v1.png)
+
+**iter.js** brings in a set of tools that creates iterators that iterator over the enumerable properties of objects.
+
+
+***
+##iter([Object])
+The main functionality comes from the ```iter``` function that is the only property attached to the scope. This function takes in an ```Object``` and returns back an *iterator* object.
+
+```javascript
+var o = { a: 0, b: 1, c: 2 },
+    i = iter(o);
+```
+
+If nothing is changed within ```iter``` then ```i``` will be a ```basic_iterator```. In which all *iterators* inherit from.
+
+***
+###Members
+The members of ```iter``` are the following:
+
+| Members        | Returns       |
+| ------------- |:-------------:|
+| is([Object])  | Boolean       |
+| length([Object])| Number        |
+| basic([Object]) | ```basic_iterator``` |
+| lite([Object]) | ```lite_iterator``` |
+| smart([Object]) | ```smart_iterator```|
+| setTo.[basic|lite|smart]() | ```iter``` |
+
