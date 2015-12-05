@@ -2,6 +2,13 @@
 
 **iter.js** brings in a set of tools that creates iterators that iterator over the enumerable properties of objects.
 
+Current version ```2.0.0```.
+
+[iter.js](http://tkellehe.github.io/utils.js/iter.js/iter.js)
+
+[iter.min.js](http://tkellehe.github.io/utils.js/iter.js/iter.min.js)
+
+[iter.compressed.js](http://tkellehe.github.io/utils.js/iter.js/iter.compressed.js)
 
 ***
 ##iter([Object])
