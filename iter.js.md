@@ -28,6 +28,7 @@ The members of ```iter``` are the following:
 | Members        | Returns       |
 | ------------- |:-------------:|
 | VERSION | String |
+| nullptr | Object |
 | is([Object])  | Boolean       |
 | length([Object])| Number        |
 | basic([Object]) | ```basic_iterator``` |
