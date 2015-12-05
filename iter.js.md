@@ -4,11 +4,11 @@
 
 Current version ```2.0.0```.
 
-[iter.js](http://tkellehe.github.io/utils.js/iter.js/iter.js)
+[iter.js](http://tkellehe.github.io/utils.js/iter.js/iter.js) 17.1KB
 
-[iter.min.js](http://tkellehe.github.io/utils.js/iter.js/iter.min.js)
+[iter.min.js](http://tkellehe.github.io/utils.js/iter.js/iter.min.js) 6.01KB
 
-[iter.compressed.js](http://tkellehe.github.io/utils.js/iter.js/iter.compressed.js)
+[iter.compressed.js](http://tkellehe.github.io/utils.js/iter.js/iter.compressed.js) 3.5KB
 
 ***
 ##iter([Object])
