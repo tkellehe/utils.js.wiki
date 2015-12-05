@@ -25,5 +25,5 @@ The members of ```iter``` are the following:
 | basic([Object]) | ```basic_iterator``` |
 | lite([Object]) | ```lite_iterator``` |
 | smart([Object]) | ```smart_iterator```|
-| setTo.\<basic\|lite\|smart\>\(\) | ```iter``` |
+| setTo.<type>() | ```iter``` |
 
