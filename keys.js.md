@@ -7,7 +7,8 @@ Current version ```1.0.0```.
 [keys.js](http://tkellehe.github.io/utils.js/keys.js/dev/keys.js) 24.4KB
 
 ***
-##keys([KEY | CODE | SHORTCUT] [, ELEMENT])
+##keys()
+```keys([KEY | CODE | SHORTCUT] [, ELEMENT])```
 
 The basic functionality of the ```keys``` function is to create ```Key``` objects that listen to events on particular keys.
 
